@@ -11,6 +11,14 @@ jobs:
         with: { distribution: temurin, java-version: 21 }
       - run: npm install
       - run: npx cap add android && npx cap sync android
+      - name: Apply launcher icons
+        run: |
+          for density in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
+            for icon in ic_launcher.png ic_launcher_round.png ic_launcher_foreground.png; do
+              install -D "android-icons/mipmap-${density}/${icon}" "android/app/src/main/res/mipmap-${density}/${icon}"
+            done
+          done
+          install -D android-icons/ic_launcher_background.xml android/app/src/main/res/values/ic_launcher_background.xml
       - run: sed -i 's/<activity/<activity android:screenOrientation="sensorLandscape"/' android/app/src/main/AndroidManifest.xml
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
