@@ -1,6 +1,6 @@
 CRÉER L'APK (gratuit, depuis un ordinateur)
 1. Créez un compte sur github.com puis un dépôt.
 2. Décompressez ce dossier et déposez tout son contenu dans le dépôt, dossier .github compris.
-3. Onglet Actions > APK Moto 974 : attendez la coche verte.
-4. Ouvrez l'exécution, téléchargez Moto974-apk, décompressez-le.
+3. Onglet Actions > APK REUNION MOTORSPORT 974 : attendez la coche verte.
+4. Ouvrez l'exécution, téléchargez REUNION-MOTORSPORT-974-apk, décompressez-le.
 5. Copiez app-debug.apk sur le téléphone et autorisez l'installation.

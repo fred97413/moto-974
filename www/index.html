@@ -2,14 +2,14 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0d2723">
-<meta name="description" content="Moto 974 — jeu de moto à La Réunion, circuit de Cilaos.">
+<meta name="description" content="REUNION MOTORSPORT 974 🇷🇪 — jeu de moto à La Réunion, circuit de Cilaos.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Moto 974">
-<title>Moto 974</title>
+<meta name="apple-mobile-web-app-title" content="REUNION MOTORSPORT 974 🇷🇪">
+<title>REUNION MOTORSPORT 974 🇷🇪</title>
 <meta name="claude:search" content="Jeu de moto 3D à La Réunion : écran d'accueil pour choisir moto, pilote, tenue et trajet, puis conduite en paysage avec direction, frein et accélérateur.">
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Bangers&display=swap");
@@ -63,7 +63,7 @@ select{width:100%}#acc select{font:700 15px system-ui,sans-serif;color:#111;back
 #podium input{flex:1;min-width:0;font:700 1.1rem system-ui;text-transform:uppercase;padding:6px}
 #podium button,#voirtop{background:#ff2e97;color:#fff;border:0;border-radius:20px;padding:8px 16px;font:700 .95rem system-ui}#voirtop{display:block;margin:10px auto}
 </style></head><body><div id="app">
-<div id="acc"><h1>Moto 974</h1><div id="bulle">En route, La Réunion ! · Saint-Louis → Cilaos</div><div class="g" id="choix"></div><p style="margin:8px auto 0;max-width:680px;text-align:center;color:#111;font-weight:800;text-shadow:0 1px #fff">Circuits rallongés : routes côtières, montagnes, volcans et pistes de La Réunion.</p><button id="start">Start !</button><label style="margin:10px auto 0;max-width:420px">Trace GPS du trajet choisi (.gpx)<input id="gpx" type="file" accept=".gpx" style="display:block;width:100%;font:13px system-ui"><small id="gpxinfo" style="font:12px system-ui"></small></label><label class="opt">Son réel du véhicule choisi (ralenti, MP3 ou WAV)<input id="sonreel" type="file" accept="audio/*" style="display:block;width:100%;font:13px system-ui"><small id="soninfo" style="font:12px system-ui"></small></label><label class="opt">Caméra<select id="camsel"><option value="0">Vue extérieure (on voit la moto / le buggy)</option><option value="1" selected>Première personne (au guidon / au volant)</option></select></label><label class="opt">Route<select id="meteo"><option value="0">Sèche</option><option value="1">Humide (pluie)</option></select></label><button id="sonacc" type="button">🔊 Son activé</button></div>
+<div id="acc"><h1>REUNION MOTORSPORT 974 🇷🇪</h1><div id="bulle">En route, La Réunion ! · Saint-Louis → Cilaos</div><div class="g" id="choix"></div><p style="margin:8px auto 0;max-width:680px;text-align:center;color:#111;font-weight:800;text-shadow:0 1px #fff">Circuits rallongés : routes côtières, montagnes, volcans et pistes de La Réunion.</p><button id="start">Start !</button><label style="margin:10px auto 0;max-width:420px">Trace GPS du trajet choisi (.gpx)<input id="gpx" type="file" accept=".gpx" style="display:block;width:100%;font:13px system-ui"><small id="gpxinfo" style="font:12px system-ui"></small></label><label class="opt">Son réel du véhicule choisi (ralenti, MP3 ou WAV)<input id="sonreel" type="file" accept="audio/*" style="display:block;width:100%;font:13px system-ui"><small id="soninfo" style="font:12px system-ui"></small></label><label class="opt">Caméra<select id="camsel"><option value="0">Vue extérieure (on voit la moto / le buggy)</option><option value="1" selected>Première personne (au guidon / au volant)</option></select></label><label class="opt">Route<select id="meteo"><option value="0">Sèche</option><option value="1">Humide (pluie)</option></select></label><button id="sonacc" type="button">🔊 Son activé</button></div>
 <div id="jeu"><div id="lignes" style="position:absolute;inset:0;opacity:0;background:repeating-conic-gradient(from 0deg,#fff 0deg .5deg,#0000 .5deg 5deg,#000 5deg 5.3deg,#0000 5.3deg 11deg);-webkit-mask:radial-gradient(ellipse,#0000 45%,#000 75%);mask:radial-gradient(ellipse,#0000 45%,#000 75%)"></div><div id="v"></div><div id="fin"></div><canvas id="carte" width="120" height="120" style="inset:auto;top:62px;right:40px;width:110px;height:110px;background:#000a;border-radius:50%"></canvas><button id="menu">Accueil</button><button id="son">🔊 Son</button>
 <div id="dir"><span>◀</span><span>▶</span></div>
 <button class="cmd" data-k="b" id="bfrein">frein</button><button class="cmd" data-k="a" id="bgaz">gaz</button></div></div>
